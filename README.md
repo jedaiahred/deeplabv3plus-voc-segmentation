@@ -1,6 +1,6 @@
 # Semantic Segmentation on Pascal VOC 2012 using DeepLabV3+
 
-**21 Classes · 94% Test Accuracy · 0.73 mIoU**
+**21 Classes · 0.73 mIoU**
 
 A complete semantic segmentation pipeline built with TensorFlow and trained on the Pascal VOC 2012 dataset. The model classifies every pixel in an image as one of 20 object categories or background.
 
@@ -12,11 +12,11 @@ A complete semantic segmentation pipeline built with TensorFlow and trained on t
 
 ## Results
 
-| Split | Accuracy | mIoU |
-|------------|----------|------|
-| Train | 99.5% | 0.98 |
-| Validation | 92.6% | 0.68 |
-| Test | 94.4% | 0.73 |
+| Split | mIoU |
+|------------|------|
+| Train | 0.98 |
+| Validation | 0.68 |
+| Test | 0.73 |
 
 ---
 
